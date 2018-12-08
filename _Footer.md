@@ -10,3 +10,8 @@
  】
 * **[후기 페이지 홈으로 이동](https://github.com/IamRoot-RISC-V-StudyGroup/RV-Chip/wiki/%EC%8A%A4%ED%84%B0%EB%94%94_%ED%9B%84%EA%B8%B0)**
 * **[RISC-V 페이지 홈으로 이동](https://github.com/IamRoot-RISC-V-StudyGroup/RV-Chip/wiki/RISC-V)**
+
+### 라이선스
+이 프로젝트는 아래 라이선스를 따릅니다.
+
+<a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License</a>.
