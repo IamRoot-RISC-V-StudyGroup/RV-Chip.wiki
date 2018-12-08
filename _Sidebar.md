@@ -1,6 +1,8 @@
 # ❑ [RISC-V](https://github.com/IamRoot-RISC-V-StudyGroup/RV-Chip/wiki/RISC-V)
 # ❑ [스터디_후기](https://github.com/IamRoot-RISC-V-StudyGroup/RV-Chip/wiki/%EC%8A%A4%ED%84%B0%EB%94%94_%ED%9B%84%EA%B8%B0)
 
+> * [25주차](https://github.com/IamRoot-RISC-V-StudyGroup/RV-Chip/wiki/%EC%8A%A4%ED%84%B0%EB%94%94_%ED%9B%84%EA%B8%B0(25%EC%A3%BC%EC%B0%A8)_Dec-08(Sat.)_2018#25%EC%A3%BC%EC%B0%A8-12%EC%9B%94-08%EC%9D%BC%ED%86%A0-)
+> * [24주차](https://github.com/IamRoot-RISC-V-StudyGroup/RV-Chip/wiki/%EC%8A%A4%ED%84%B0%EB%94%94_%ED%9B%84%EA%B8%B0(24%EC%A3%BC%EC%B0%A8)_Dec-01(Sat.)_2018#24%EC%A3%BC%EC%B0%A8-12%EC%9B%94-01%EC%9D%BC%ED%86%A0-)
 > * [23주차](https://github.com/IamRoot-RISC-V-StudyGroup/RV-Chip/wiki/%EC%8A%A4%ED%84%B0%EB%94%94_%ED%9B%84%EA%B8%B0(23%EC%A3%BC%EC%B0%A8)_Nov-17(Sat.)_2018#23%EC%A3%BC%EC%B0%A8-11%EC%9B%94-17%EC%9D%BC%ED%86%A0-)
 > * [22주차](https://github.com/IamRoot-RISC-V-StudyGroup/RV-Chip/wiki/%EC%8A%A4%ED%84%B0%EB%94%94_%ED%9B%84%EA%B8%B0(22%EC%A3%BC%EC%B0%A8)_Nov-10(Sat.)_2018#22%EC%A3%BC%EC%B0%A8-11%EC%9B%94-10%EC%9D%BC%ED%86%A0-)
 > * [21주차](https://github.com/IamRoot-RISC-V-StudyGroup/RV-Chip/wiki/%EC%8A%A4%ED%84%B0%EB%94%94_%ED%9B%84%EA%B8%B0(21%EC%A3%BC%EC%B0%A8)_Nov-03(Sat.)_2018#21%EC%A3%BC%EC%B0%A8-11%EC%9B%94-03%EC%9D%BC%ED%86%A0-)
